@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Vector DB & local RAG index
+chroma_store/
+data/resume_metadata.json
+
+# Generated reports & temporary outputs
+outputs/
+
+# macOS & IDE files
+.DS_Store
+.vscode/
+.idea/
+*.swp
